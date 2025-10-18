@@ -1,0 +1,16 @@
+OrderID,CustomerName,Region,Product,Quantity,Price,Discount,Total,OrderDate
+1001,John Doe,North,Keyboard,3,25.5,0.05,72.68,2024-03-15
+1002,Jane Smith,West,Mouse,5,15.0,0,75.0,2024-03-16
+1003,Mark Lee,East,Monitor,2,199.99,0.1,359.98,2024-03-17
+1004,Sara Khan,North,Laptop,1,899.0,0.2,719.2,2024-03-17
+1005,Ali Wong,South,Keyboard,4,25.5,0,102.0,2024-03-18
+1006,Tom Hanks,West,Mouse,10,15.0,0.15,127.5,2024-03-18
+1007,Maria Garcia,North,Monitor,1,210.0,0,210.0,2024-03-19
+1008,Chris Evans,East,Laptop,2,950.0,0.05,1805.0,2024-03-19
+1009,Emily Clark,South,Keyboard,2,25.5,0.1,45.9,2024-03-20
+1010,David Jones,West,Mouse,1,15.0,0,15.0,2024-03-21
+1011,,South,Monitor,1,199.99,0.1,179.99,2024-03-21
+1012,Lara Croft,North,Laptop,3,900.0,0.25,2025.0,2024-03-22
+1013,John Doe,North,Mouse,0,15.0,0,0,2024-03-22
+1014,Anna Patel,East,Monitor,2,0,0,0,2024-03-23
+1015,James Bond,West,Laptop,1,850.0,,850.0,2024-03-24
