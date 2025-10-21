@@ -1,33 +1,35 @@
 import express from "express";
 import dotenv from "dotenv";
 dotenv.config({
-    quiet: true
+  quiet: true,
 });
 
-import agent from "./agents/file-analyzer-agent";
+import routes from "./routes/index";
 
 class App {
-    private app: express.Application;
+  private app: express.Application;
 
-    constructor() {
-        this.app = express();
-    }
+  constructor() {
+    this.app = express();
+    this.middlewares();
+    this.routes();
+  }
 
-    start(port: number) {
-        this.app.listen(port, () => {
-            console.log(`Server is running on port ${port}`);
-        });
+  start(port: number) {
+    this.app.listen(port, () => {
+      console.log(`Server is running on port ${port}`);
+    });
+  }
 
+  // middleware setup
+  middlewares() {
+    this.app.use(express.json());
+    this.app.use("/api", routes);
+  }
 
-
-
-        agent.run("Analyze the contents of the provided file and summarize the key points.").then((response: any) => {
-            console.log("Agent Response:", response);
-        }).catch((error: any) => {
-            console.error("Error running agent:", error);
-        });
-    }
+  routes() {
+    this.app.use("/", routes);
+  }
 }
-
 
 export default App;

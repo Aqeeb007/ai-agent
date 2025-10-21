@@ -1,0 +1,2 @@
+### Subscribe to server events (SSE)
+POST http://localhost:8080/api/analyze
