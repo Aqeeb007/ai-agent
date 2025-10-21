@@ -1,2 +1,6 @@
 ### Subscribe to server events (SSE)
 POST http://localhost:8080/api/analyze
+
+{
+    "prompt": "Analyze the following file for potential security vulnerabilities.",
+}

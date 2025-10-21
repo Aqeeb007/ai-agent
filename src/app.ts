@@ -23,12 +23,12 @@ class App {
 
   // middleware setup
   middlewares() {
-    this.app.use(express.json());
-    this.app.use("/api", routes);
+    this.app.use(express.json({ limit: "10mb" })); // Increase limit for larger payloads
+    this.app.use(express.urlencoded({ extended: true })); // For form data
   }
 
   routes() {
-    this.app.use("/", routes);
+    this.app.use("/api", routes); // API routes with /api prefix
   }
 }
 
